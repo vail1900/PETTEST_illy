@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@400;700&family=ZCOOL+XiaoWei&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans SC", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Noto Serif SC", serif;
+  --font-artistic: "ZCOOL XiaoWei", serif;
+
+  --color-cream: #FCF9F5;
+  --color-beige-light: #F7F2EB;
+  --color-beige-dark: #EBE3D5;
+  --color-sage-muted: #8DA399;
+  --color-sage-light: #D8E2DC;
+  --color-text-main: #3D3D3D;
+  --color-text-muted: #8A8A8A;
+}
+
+@layer base {
+  body {
+    @apply bg-cream font-sans text-text-main antialiased;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
